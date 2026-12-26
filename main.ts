@@ -1,3 +1,4 @@
+// Cross-symbol risk-adjusted momentum rotation bot for hourly Solana bars.
 import {
   BPS,
   runBars,
